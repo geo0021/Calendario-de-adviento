@@ -69,7 +69,6 @@ animation:pop .3s ease;max-height:85vh;overflow:auto}
 <h1 id="titulo"></h1>
 <p class="sub" id="sub"></p>
 <div class="board" id="board"></div>
-<div class="tools"><button id="test">Modo prueba (abrir todas)</button></div>
 <div class="modal" id="modal"><div class="card" id="card"></div></div>
 
 <script>
@@ -143,7 +142,6 @@ function open(n,locked){
 }
 function close(){document.getElementById('modal').classList.remove('show')}
 document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')close()};
-document.getElementById('test').onclick=()=>{test=!test;draw()};
 draw();
 </script>
 </body>
