@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -73,9 +74,10 @@ animation:pop .3s ease;max-height:85vh;overflow:auto}
 <div class="modal" id="modal"><div class="card" id="card"></div></div>
 
 <script>
-const NOMBRE = "Nicky G";           
-const AÑO = 2026;                   
+const NOMBRE = "Nicky G";
+const AÑO = 2026;
 const FIRMA = "Con amor Geo";
+
 const M = {
  1:{e:"🎬",t:"CapCut pro",x:"Te regalo un mes de CapCut pro para que puedas meterle mejor calidad a tus videos"},
  2:{e:"⏣",t:"Robux",x:"Vale por 80 robux en tu cuenta"},
@@ -106,6 +108,7 @@ const M = {
 const ORDEN=[7,15,1,22,10,24,4,13,9,20,18,2,5,16,11,3,23,19,8,14,12,17,6,21];
 const W2=[1,9,11,17], H2=[13,3,19,21];
 const COL={7:0,15:3,1:2,22:1,10:2,4:1,13:0,9:2,20:3,18:0,2:1,5:2,16:0,11:2,3:3,23:1,19:0,8:1,14:2,12:3,17:1,6:0,21:2};
+
 document.getElementById('titulo').textContent="Calendario de adviento para "+NOMBRE;
 document.getElementById('sub').textContent="Toca la puerta de hoy para ver tu sorpresa 🎄";
 
@@ -131,6 +134,7 @@ function draw(){
   board.appendChild(b);
  });
 }
+
 function open(n,locked){
  if(locked){alert("Esta puerta se abre el "+n+" de diciembre 💕");return;}
  const m=M[n];
@@ -142,6 +146,7 @@ function open(n,locked){
  document.getElementById('modal').classList.add('show');
  if(!opened.includes(n)){opened.push(n);try{localStorage.setItem('abiertas',JSON.stringify(opened))}catch(e){} btns[n].classList.add('opened');}
 }
+
 function close(){document.getElementById('modal').classList.remove('show')}
 document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')close()};
 draw();
